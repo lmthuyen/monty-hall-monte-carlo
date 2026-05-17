@@ -19,3 +19,6 @@ A single-file, browser-based Monte Carlo simulation of the Monty Hall Problem, b
 
 **Key Insight:**
 * Switching doors wins 2/3 of the time because your initial pick is wrong 2/3 of the time - and the host always reveals a goat. The simulation visually confirms this as trial count increases.
+
+**WebApp Preview:**
+<img width="1920" height="1026" alt="Screenshot 2026-05-17 at 2 02 30 PM" src="https://github.com/user-attachments/assets/8571fd68-90cf-4a5d-b5c5-72a192e249ca" />
